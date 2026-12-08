@@ -1,0 +1,12 @@
+# Initial Milestone 3 thresholds. Tune with labelled videos before reporting results.
+torso_angle_threshold_deg: 60.0
+bbox_aspect_ratio_threshold: 1.0
+downward_displacement_threshold: 0.25
+motion_window_seconds: 0.50
+min_motion_interval_seconds: 0.15
+fall_hold_seconds: 2.0
+recovery_torso_angle_deg: 35.0
+recovery_aspect_ratio: 0.80
+recovery_consecutive_frames: 3
+min_torso_length_pixels: 10.0
+history_limit: 120

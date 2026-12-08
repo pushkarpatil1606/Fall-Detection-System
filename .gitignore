@@ -1,0 +1,66 @@
+# ==============================
+# Python
+# ==============================
+
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables / secrets
+.env
+.env.*
+
+
+
+# ==============================
+# Videos / Large Media
+# ==============================
+
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# ==============================
+# Experiment Outputs
+# ==============================
+
+runs/
+wandb/
+results/*
+
+# Keep milestone folders and their .gitkeep files
+!results/milestone-1/
+!results/milestone-1/.gitkeep
+!results/milestone-2/
+!results/milestone-2/.gitkeep
+!results/milestone-3/
+!results/milestone-3/.gitkeep
+!results/milestone-4/
+!results/milestone-4/.gitkeep
+
+# ==============================
+# Jupyter
+# ==============================
+
+.ipynb_checkpoints/
+
+# ==============================
+# IDE
+# ==============================
+
+.vscode/
+.idea/
+
+# ==============================
+# OS
+# ==============================
+
+.DS_Store
+Thumbs.db
